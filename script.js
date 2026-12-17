@@ -1,5 +1,5 @@
 
-// Abre e fecha o menu em celulares.
+
 const menuBotao = document.getElementById("menuBotao");
 const menu = document.getElementById("menu");
 
@@ -7,7 +7,7 @@ menuBotao.addEventListener("click", function () {
     menu.classList.toggle("aberto");
 });
 
-// Mostra informações da motocicleta.
+
 const botoes = document.querySelectorAll(".botao-detalhes");
 
 botoes.forEach(function (botao) {

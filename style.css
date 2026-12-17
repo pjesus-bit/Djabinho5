@@ -1,5 +1,5 @@
 
-/* Configurações gerais */
+
 * {
     margin: 0;
     padding: 0;
@@ -28,11 +28,14 @@ a {
     margin: auto;
 }
 
-/* Cabeçalho */
+
 .cabecalho {
     position: relative;
     background: #0d1c23;
     border-bottom: 1px solid #1b3942;
+    position: fixed;
+    width: 100%;
+    top: 0;
 }
 
 .cabecalho-conteudo {
@@ -70,7 +73,7 @@ a {
     cursor: pointer;
 }
 
-/* Apresentação */
+
 .inicio {
     padding: 65px 0;
 }
@@ -123,7 +126,7 @@ a {
     border-radius: 8px;
 }
 
-/* Seções e cartões */
+
 .secao {
     padding: 55px 0;
 }
@@ -204,7 +207,7 @@ a {
     margin-top: 18px;
 }
 
-/* Sobre e vantagens */
+
 .sobre {
     background: #0d1c23;
 }
