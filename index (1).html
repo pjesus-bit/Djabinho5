@@ -10,11 +10,11 @@
 </head>
 <body>
 
-    <header class="cabecalho" id="inicio">
+    <header class="cabecalho">
         <div class="container cabecalho-conteudo">
             <a href="#inicio" class="logo">VOLT <span>MOTOS</span></a>
 
-            <button class="menu-botao" id="menuBotao">☰</button>
+            <button class="menu-botao" id="menuBotao" type="button">☰</button>
 
             <nav class="menu" id="menu">
                 <a href="#inicio">Início</a>
@@ -25,180 +25,91 @@
         </div>
     </header>
 
-    <main>
+    <main id="paginaCatalogo">
 
-     
-        <section class="inicio">
+        <section class="inicio" id="inicio">
             <div class="container inicio-conteudo">
 
                 <div class="inicio-texto">
-                    <span class="subtitulo">MOBILIDADE ELÉTRICA</span>
+                    <span class="subtitulo">MOTOCICLETAS ELÉTRICAS</span>
 
-                    <h1>Conheça nossas <span>motos elétricas.</span></h1>
+                    <h1>Conheça nossa linha de <span>motos elétricas.</span></h1>
 
                     <p>
-                        Modelos econômicos e modernos para facilitar
-                        seus deslocamentos no dia a dia.
+                        Confira nossos modelos, escolha sua cor
+                        preferida e encontre a moto ideal.
                     </p>
 
-                    <a href="#motos" class="botao">Ver modelos</a>
+                    <a href="#motos" class="botao">Ver motocicletas</a>
                 </div>
 
                 <img class="inicio-imagem"
                     src="https://www.motosmart.com.br/imagens/modelos%20basic/capa_site.jpg"
-                    alt="Moto elétrica em destaque">
+                    alt="Moto elétrica">
             </div>
         </section>
 
-        <!-- Catálogo -->
         <section class="secao" id="motos">
             <div class="container">
 
-                <h2>Nossas motos</h2>
+                <span class="subtitulo">CATÁLOGO</span>
+                <h2>Nossas motocicletas</h2>
+
                 <p class="descricao-secao">
-                    Escolha o modelo ideal para sua rotina.
+                    Escolha um modelo e confira as opções disponíveis.
                 </p>
 
-                <div class="grade-motos">
-
-                    <article class="cartao-moto">
-                        <img src="https://www.motosmart.com.br/imagens/catalogos/urban/copa.jpg"
-                            alt="Moto elétrica Volt City">
-
-                        <div class="cartao-conteudo">
-                            <h3>Volt City</h3>
-                            <p>Compacta e prática para trajetos urbanos.</p>
-                            <strong>R$ 6.990,00</strong>
-                            <button class="botao-detalhes"
-                                data-modelo="Volt City"
-                                data-preco="R$ 6.990,00">
-                                Ver detalhes
-                            </button>
-                        </div>
-                    </article>
-
-                    <article class="cartao-moto">
-                        <img src="https://www.motosmart.com.br/imagens/catalogos/urban/berrini.jpg"
-                            alt="Moto elétrica Volt Urban">
-
-                        <div class="cartao-conteudo">
-                            <h3>Volt Urban</h3>
-                            <p>Um modelo confortável para o uso diário.</p>
-                            <strong>R$ 7.490,00</strong>
-                            <button class="botao-detalhes"
-                                data-modelo="Volt Urban"
-                                data-preco="R$ 7.490,00">
-                                Ver detalhes
-                            </button>
-                        </div>
-                    </article>
-
-                    <article class="cartao-moto">
-                        <img src="https://www.motosmart.com.br/imagens/catalogos/urban/jurere.jpg"
-                            alt="Moto elétrica Volt Move">
-
-                        <div class="cartao-conteudo">
-                            <h3>Volt Move</h3>
-                            <p>Design moderno para circular pela cidade.</p>
-                            <strong>R$ 8.290,00</strong>
-                            <button class="botao-detalhes"
-                                data-modelo="Volt Move"
-                                data-preco="R$ 8.290,00">
-                                Ver detalhes
-                            </button>
-                        </div>
-                    </article>
-
-                    <article class="cartao-moto">
-                        <img src="https://www.motosmart.com.br/imagens/catalogos/urban/leblon.jpg"
-                            alt="Moto elétrica Volt Plus">
-
-                        <div class="cartao-conteudo">
-                            <h3>Volt Plus</h3>
-                            <p>Mais espaço e conforto para seus percursos.</p>
-                            <strong>R$ 9.190,00</strong>
-                            <button class="botao-detalhes"
-                                data-modelo="Volt Plus"
-                                data-preco="R$ 9.190,00">
-                                Ver detalhes
-                            </button>
-                        </div>
-                    </article>
-
+                <div class="filtros">
+                    <button class="filtro ativo" data-filtro="todos" type="button">Todas</button>
+                    <button class="filtro" data-filtro="urbana" type="button">Urbanas</button>
+                    <button class="filtro" data-filtro="scooter" type="button">Scooters</button>
+                    <button class="filtro" data-filtro="custom" type="button">Custom</button>
                 </div>
 
-                <p class="observacao">
-                    
-                </p>
-
+                <div class="grade-motos" id="listaMotos"></div>
             </div>
         </section>
 
-       
         <section class="secao sobre" id="sobre">
             <div class="container">
-                <h2>Sobre a loja</h2>
+                <h2>Sobre a Volt Motos</h2>
 
                 <p>
-                    A Volt Motos é uma concessionária 
-                    especializada em motocicletas elétricas.
-                    Localizada no fim do Mundo (mais conhecido como Coroadinho), São Luís/MA,
-                    oferecemos modelos modernos e econômicos para facilitar a mobilidade urbana.
+                    A Volt Motos é uma concessionária especializada em motocicletas elétricas, oferecendo uma ampla variedade de modelos para atender às necessidades dos nossos clientes. Nosso compromisso é fornecer veículos de alta qualidade, sustentáveis e eficientes, contribuindo para um futuro mais verde e consciente. estamos localizados na Rua da felicidade no Coroadinho São Luis Ma
                 </p>
             </div>
         </section>
 
-        
-        <section class="secao" id="vantagens">
+        <section class="secao" id="contato">
             <div class="container">
-
-                <h2>Vantagens das motos elétricas</h2>
-
-                <div class="vantagens">
-
-                    <div class="vantagem">
-                        <h3>Economia</h3>
-                        <p>Menor gasto com energia em comparação ao combustível.</p>
-                    </div>
-
-                    <div class="vantagem">
-                        <h3>Praticidade</h3>
-                        <p>Uma opção para facilitar os deslocamentos diários.</p>
-                    </div>
-
-                    <div class="vantagem">
-                        <h3>Menos poluição</h3>
-                        <p>Não emite gases pelo escapamento durante o uso.</p>
-                    </div>
-
-                </div>
-            </div>
-        </section>
-
-       
-        <section class="secao contato" id="contato">
-            <div class="container">
-
                 <h2>Contato</h2>
 
-                <p>Entre em contato para saber mais sobre nossos modelos.</p>
-
-                <p><strong>Telefone:</strong> (98) 96767-6767</p>
-
-                <p><strong>E-mail:</strong> Ben10.Oficial.Original.10@gmail.com.br</p>
-
-                <p><strong>Endereço:</strong> Rua da Felicidade - Coroadinho, 69 — São Luís/MA</p>
-
-               
+                <p>Telefone: (98) 6767-6969</p>
+                <p>E-mail: Ben10.oficial.10@gmail.com</p>
+                <p>Endereço: São Luís - MA</p>
             </div>
         </section>
 
     </main>
 
+    <main id="paginaDetalhes" hidden>
+        <section class="secao">
+            <div class="container">
+
+                <button type="button" id="voltarCatalogo" class="voltar">
+                    ← Voltar para as motos
+                </button>
+
+                <div id="conteudoDetalhe"></div>
+
+            </div>
+        </section>
+    </main>
+
     <footer class="rodape">
         <div class="container">
-            <p>© 2026 Volt Motos. Todos os direitos reservados.</p>
-            <a href="#inicio">Voltar ao início</a>
+            <a href="#inicio" class="logo">VOLT <span>MOTOS</span></a>
+            <p>© 2026 Volt Motos. Todos os não direitos reservados.</p>
         </div>
     </footer>
 
